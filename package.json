@@ -1,0 +1,17 @@
+{
+  "name": "path-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple tower defense game, wrapped for Android with Capacitor",
+  "scripts": {
+    "start": "node server.js",
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
+}
