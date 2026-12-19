@@ -1,0 +1,7 @@
+node_modules/
+*.log
+server.pid
+
+# Binary template files that Capacitor/Gradle generate (kept out of git)
+android/gradle/wrapper/gradle-wrapper.jar
+android/app/src/main/res/*/*.png
